@@ -1,0 +1,30 @@
+{
+  "id": "4df66bfe-40b5-4f7f-aed9-73bd3fa9126f",
+  "afgegeven_op": "2026-12-02T00:06:26.269Z",
+  "paar": "CAD/CHF",
+  "richting": "short",
+  "kwaliteit": "B",
+  "horizon": "12w",
+  "strategie": "inflation-divergence",
+  "bucket": "Inflation divergence",
+  "regel_id": "M2-W3-L1-03",
+  "regels": [
+    "M2-W3-L1-03",
+    "M2-W3-L1-01",
+    "M2-W3-L1-13",
+    "M2-W3-L1-06"
+  ],
+  "nulpunt": 0.59363,
+  "nulpunt_betekenis": "koers bij afgifte, alleen het meetpunt voor de beweging; geen instapprijs",
+  "atr_bij_afgifte": 0.003345,
+  "lagen": [
+    "R",
+    "I"
+  ],
+  "regime": "Risk-off",
+  "drempelset": "set 1",
+  "signaalset": "signaalset 3",
+  "invalidatie": "IDS onder 10 of stand terug in de dode zone",
+  "hash": "7d973c4d1a1272df8200b1e1876cda2021a45003f1ff835d21ee046174c5c04e",
+  "status": "papier-live · geen advies"
+}
