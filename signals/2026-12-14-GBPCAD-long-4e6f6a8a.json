@@ -1,0 +1,31 @@
+{
+  "id": "4e6f6a8a-d188-4ec8-ac9d-d7992dd56864",
+  "afgegeven_op": "2026-12-14T23:03:29.429Z",
+  "paar": "GBP/CAD",
+  "richting": "long",
+  "kwaliteit": "B",
+  "horizon": "12w",
+  "strategie": "yield-differential",
+  "bucket": "Yield differential",
+  "regel_id": "M1-BON-25",
+  "regels": [
+    "M1-BON-25",
+    "M1-W1-L1-20 t/m 23",
+    "M2-W2-L1-15",
+    "M1-BON-49/50",
+    "M1-BON-52/53"
+  ],
+  "nulpunt": 1.85361,
+  "nulpunt_betekenis": "koers bij afgifte, alleen het meetpunt voor de beweging; geen instapprijs",
+  "atr_bij_afgifte": 0.007499,
+  "lagen": [
+    "R",
+    "I"
+  ],
+  "regime": "Risk-off",
+  "drempelset": "set 1",
+  "signaalset": "signaalset 3",
+  "invalidatie": "YDS onder 10 of stand terug in de dode zone (±15)",
+  "hash": "0c55ffaaeb235afb52ec0d3b9f1f264ea590decf45b61788551cd26331418e25",
+  "status": "papier-live · geen advies"
+}
