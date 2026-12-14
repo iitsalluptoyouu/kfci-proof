@@ -1,0 +1,30 @@
+{
+  "id": "bdf306f6-32c4-49a3-9a6d-0c0f1d3209bc",
+  "afgegeven_op": "2026-12-14T23:03:28.580Z",
+  "paar": "EUR/CAD",
+  "richting": "long",
+  "kwaliteit": "B",
+  "horizon": "12w",
+  "strategie": "inflation-divergence",
+  "bucket": "Inflation divergence",
+  "regel_id": "M2-W3-L1-03",
+  "regels": [
+    "M2-W3-L1-03",
+    "M2-W3-L1-01",
+    "M2-W3-L1-13",
+    "M2-W3-L1-06"
+  ],
+  "nulpunt": 1.54985,
+  "nulpunt_betekenis": "koers bij afgifte, alleen het meetpunt voor de beweging; geen instapprijs",
+  "atr_bij_afgifte": 0.006865,
+  "lagen": [
+    "R",
+    "I"
+  ],
+  "regime": "Risk-off",
+  "drempelset": "set 1",
+  "signaalset": "signaalset 3",
+  "invalidatie": "IDS onder 10 of stand terug in de dode zone",
+  "hash": "57ae7377453734406d23af4969dcfb658e090945180ab583d2c2137f55fbafb7",
+  "status": "papier-live · geen advies"
+}
