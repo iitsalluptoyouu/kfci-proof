@@ -1,0 +1,31 @@
+{
+  "id": "9c91925d-9f09-4cac-87dc-854709b02094",
+  "afgegeven_op": "2026-12-16T01:26:55.845Z",
+  "paar": "USD/CAD",
+  "richting": "long",
+  "kwaliteit": "B",
+  "horizon": "12w",
+  "strategie": "yield-differential",
+  "bucket": "Yield differential",
+  "regel_id": "M1-BON-25",
+  "regels": [
+    "M1-BON-25",
+    "M1-W1-L1-20 t/m 23",
+    "M2-W2-L1-15",
+    "M1-BON-49/50",
+    "M1-BON-52/53"
+  ],
+  "nulpunt": 1.44214,
+  "nulpunt_betekenis": "koers bij afgifte, alleen het meetpunt voor de beweging; geen instapprijs",
+  "atr_bij_afgifte": 0.006835,
+  "lagen": [
+    "G",
+    "I"
+  ],
+  "regime": "Risk-off",
+  "drempelset": "set 1",
+  "signaalset": "signaalset 3",
+  "invalidatie": "YDS onder 10 of stand terug in de dode zone (±15)",
+  "hash": "dcdaf7efcfb6a1211ca40df195f0b7e20ab2a1ee54ea55d4867c5784174d5d7d",
+  "status": "papier-live · geen advies"
+}
