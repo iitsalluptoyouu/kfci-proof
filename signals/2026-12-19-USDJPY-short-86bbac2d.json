@@ -1,0 +1,31 @@
+{
+  "id": "86bbac2d-36f8-4ea5-b303-51fd671c9f5f",
+  "afgegeven_op": "2026-12-19T10:55:54.430Z",
+  "paar": "USD/JPY",
+  "richting": "short",
+  "kwaliteit": "B",
+  "horizon": "1w",
+  "strategie": "event-driven",
+  "bucket": "Event-driven",
+  "regel_id": "M2-W4-L2-02",
+  "regels": [
+    "M2-W4-L2-02",
+    "M1-W1-L5-01 t/m 25",
+    "M2-W5-L2-20",
+    "M2-W5-L2-21"
+  ],
+  "nulpunt": 161.744,
+  "nulpunt_betekenis": "koers bij afgifte, alleen het meetpunt voor de beweging; geen instapprijs",
+  "atr_bij_afgifte": 0.7556,
+  "lagen": [
+    "R",
+    "I",
+    "S"
+  ],
+  "regime": "Risk-off",
+  "drempelset": "set 1",
+  "signaalset": "signaalset 3",
+  "invalidatie": "herprijzing (2Y keert) of stand terug in de dode zone",
+  "hash": "7d6dfbf56b9378659db6cc4e4deaf9ba907ea35a6b303d4c3c73230a0c500c5f",
+  "status": "papier-live · geen advies"
+}
