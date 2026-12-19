@@ -1,0 +1,270 @@
+{
+  "week": "2026-W51",
+  "gemaakt_op": "2026-12-19T01:07:45.784Z",
+  "hash": "f7dcb945c7d2e0b054316174d5d6cb9e57b19eac6f9281404bec1caf82875c1c",
+  "aantal_signalen": 10,
+  "signalen": [
+    {
+      "id": "f5d85dd9-7ed3-4783-94ba-843d590f05ab",
+      "afgegeven_op": "2026-10-18T21:04:32.107+00:00",
+      "paar": "EUR/AUD",
+      "richting": "long",
+      "strategie": "inflation-divergence",
+      "kwaliteit": "B",
+      "entry": 1.60589,
+      "stop": 1.59218,
+      "target": 1.62417,
+      "lagen": [
+        "R",
+        "I"
+      ],
+      "regime": "Risk-off",
+      "drempelset": "set 1",
+      "hash": "e8e4106e86c84e35181912bae7e56ca169375faefcda4c7804c02fc3d43ee373",
+      "proof_commit": "df510c6375cba4ba710826d654518a78f0252147",
+      "uitkomsten": [
+        {
+          "horizon": "1w",
+          "r": -1,
+          "oordeel": "FOUT"
+        },
+        {
+          "horizon": "4w",
+          "r": -1,
+          "oordeel": "FOUT"
+        }
+      ]
+    },
+    {
+      "id": "c6e4cc59-3bda-4c2e-93b4-76ecb1843d90",
+      "afgegeven_op": "2026-11-16T13:52:39.376+00:00",
+      "paar": "EUR/CAD",
+      "richting": "long",
+      "strategie": "inflation-divergence",
+      "kwaliteit": "B",
+      "entry": null,
+      "stop": null,
+      "target": null,
+      "lagen": [
+        "R",
+        "I"
+      ],
+      "regime": "Risk-off",
+      "drempelset": "set 1",
+      "hash": "f4b3eecef86ebc3067954d56dc3b5eeaae629c31c0c02b6d95e8a8144b7df4ac",
+      "proof_commit": "ab796b27298549a56a2c33c97969a8dd45725fc7",
+      "uitkomsten": [
+        {
+          "horizon": "1w",
+          "r": null,
+          "oordeel": "FOUT"
+        },
+        {
+          "horizon": "4w",
+          "r": null,
+          "oordeel": "FOUT"
+        }
+      ]
+    },
+    {
+      "id": "eed4d35e-f219-44ba-9b6b-d38c5e1e4e6b",
+      "afgegeven_op": "2026-11-17T14:45:02.17+00:00",
+      "paar": "GBP/CAD",
+      "richting": "long",
+      "strategie": "yield-differential",
+      "kwaliteit": "B",
+      "entry": null,
+      "stop": null,
+      "target": null,
+      "lagen": [
+        "R",
+        "G"
+      ],
+      "regime": "Risk-off",
+      "drempelset": "set 1",
+      "hash": "fcfa12da000315766b41c83836c2a5ee32df8a3fd7748f957f79eba1e9c3f169",
+      "proof_commit": "bd0bbfd0316761e7f91d25634d6e0aab9c4cfd4a",
+      "uitkomsten": [
+        {
+          "horizon": "1w",
+          "r": null,
+          "oordeel": "FOUT"
+        },
+        {
+          "horizon": "4w",
+          "r": null,
+          "oordeel": "FOUT"
+        }
+      ]
+    },
+    {
+      "id": "4993ecac-bdf9-4061-82d7-f0ec973fcf01",
+      "afgegeven_op": "2026-11-17T14:45:02.321+00:00",
+      "paar": "EUR/CAD",
+      "richting": "long",
+      "strategie": "yield-differential",
+      "kwaliteit": "B",
+      "entry": null,
+      "stop": null,
+      "target": null,
+      "lagen": [
+        "R",
+        "I"
+      ],
+      "regime": "Risk-off",
+      "drempelset": "set 1",
+      "hash": "52b38375f1e1b666aa54b2f15de749e08ea7fca425615eb6e7ca76105af357e3",
+      "proof_commit": null,
+      "uitkomsten": [
+        {
+          "horizon": "1w",
+          "r": null,
+          "oordeel": "FOUT"
+        },
+        {
+          "horizon": "4w",
+          "r": null,
+          "oordeel": "FOUT"
+        }
+      ]
+    },
+    {
+      "id": "b5fc076d-2bba-4bf9-86c8-549fcb8d6aa8",
+      "afgegeven_op": "2026-11-17T14:45:03.746+00:00",
+      "paar": "GBP/NZD",
+      "richting": "long",
+      "strategie": "yield-differential",
+      "kwaliteit": "B",
+      "entry": null,
+      "stop": null,
+      "target": null,
+      "lagen": [
+        "R",
+        "G"
+      ],
+      "regime": "Risk-off",
+      "drempelset": "set 1",
+      "hash": "ec7e297e22d20f164b7d70ab9e98240a7f7292bb417235505d73fb1431c15596",
+      "proof_commit": null,
+      "uitkomsten": [
+        {
+          "horizon": "1w",
+          "r": null,
+          "oordeel": "FOUT"
+        },
+        {
+          "horizon": "4w",
+          "r": null,
+          "oordeel": "VLAK"
+        }
+      ]
+    },
+    {
+      "id": "4df66bfe-40b5-4f7f-aed9-73bd3fa9126f",
+      "afgegeven_op": "2026-12-02T00:06:26.269+00:00",
+      "paar": "CAD/CHF",
+      "richting": "short",
+      "strategie": "inflation-divergence",
+      "kwaliteit": "B",
+      "entry": null,
+      "stop": null,
+      "target": null,
+      "lagen": [
+        "R",
+        "I"
+      ],
+      "regime": "Risk-off",
+      "drempelset": "set 1",
+      "hash": "7d973c4d1a1272df8200b1e1876cda2021a45003f1ff835d21ee046174c5c04e",
+      "proof_commit": "4de437906c040fe4d1e2000b1ca06846d4c08f9b",
+      "uitkomsten": [
+        {
+          "horizon": "1w",
+          "r": null,
+          "oordeel": "FOUT"
+        }
+      ]
+    },
+    {
+      "id": "bdf306f6-32c4-49a3-9a6d-0c0f1d3209bc",
+      "afgegeven_op": "2026-12-14T23:03:28.58+00:00",
+      "paar": "EUR/CAD",
+      "richting": "long",
+      "strategie": "inflation-divergence",
+      "kwaliteit": "B",
+      "entry": null,
+      "stop": null,
+      "target": null,
+      "lagen": [
+        "R",
+        "I"
+      ],
+      "regime": "Risk-off",
+      "drempelset": "set 1",
+      "hash": "57ae7377453734406d23af4969dcfb658e090945180ab583d2c2137f55fbafb7",
+      "proof_commit": "27e677ebee70cb6b1d64a719753f3d6b4d7ac0c1",
+      "uitkomsten": []
+    },
+    {
+      "id": "5fba3b82-3c45-437c-8ec3-07aff30d1656",
+      "afgegeven_op": "2026-12-14T23:03:28.684+00:00",
+      "paar": "CAD/JPY",
+      "richting": "short",
+      "strategie": "inflation-divergence",
+      "kwaliteit": "B",
+      "entry": null,
+      "stop": null,
+      "target": null,
+      "lagen": [
+        "R",
+        "G",
+        "I"
+      ],
+      "regime": "Risk-off",
+      "drempelset": "set 1",
+      "hash": "6f4dc8150a145fa487c932a85c5c8ba99edd466874575406577a620bb074b506",
+      "proof_commit": null,
+      "uitkomsten": []
+    },
+    {
+      "id": "4e6f6a8a-d188-4ec8-ac9d-d7992dd56864",
+      "afgegeven_op": "2026-12-14T23:03:29.429+00:00",
+      "paar": "GBP/CAD",
+      "richting": "long",
+      "strategie": "yield-differential",
+      "kwaliteit": "B",
+      "entry": null,
+      "stop": null,
+      "target": null,
+      "lagen": [
+        "R",
+        "I"
+      ],
+      "regime": "Risk-off",
+      "drempelset": "set 1",
+      "hash": "0c55ffaaeb235afb52ec0d3b9f1f264ea590decf45b61788551cd26331418e25",
+      "proof_commit": "ce3c4511b851bfeb43ef1553b18b81dee400e854",
+      "uitkomsten": []
+    },
+    {
+      "id": "9c91925d-9f09-4cac-87dc-854709b02094",
+      "afgegeven_op": "2026-12-16T01:26:55.845+00:00",
+      "paar": "USD/CAD",
+      "richting": "long",
+      "strategie": "yield-differential",
+      "kwaliteit": "B",
+      "entry": null,
+      "stop": null,
+      "target": null,
+      "lagen": [
+        "G",
+        "I"
+      ],
+      "regime": "Risk-off",
+      "drempelset": "set 1",
+      "hash": "dcdaf7efcfb6a1211ca40df195f0b7e20ab2a1ee54ea55d4867c5784174d5d7d",
+      "proof_commit": "6be2b7d3a43590f9dbe31af67053b4a59dab9126",
+      "uitkomsten": []
+    }
+  ]
+}
